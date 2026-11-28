@@ -3,6 +3,12 @@
 LAN Polling / Voting application made in Java (Swing + Sockets + Threads).
 One computer runs the **Server** and creates a poll, other computers run the **Client** and vote.
 
+### Download Executable (.exe)
+
+| File Name | Download Link |
+| :--- | :--- |
+| VotingPortal-1.0.0.exe | [<u>Click to Download</u>](https://github.com/varshajangid07/LAN_Polling-Voting_Application-/releases/latest/download/VotingPortal-1.0.0.exe) |
+
 ## Features
 - Create poll with multiple options
 - Multiple clients can connect
